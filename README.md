@@ -14,17 +14,18 @@ skills runs and competition footage published **since 1 August 2026**. Data coll
 | `videos-top20-last30days.csv` | The ranked 20 published 14 Oct – 14 Nov 2026, same columns (22 rows: the top 20 plus the two just outside). |
 | `videos-below-cut.csv` | Ranks 51–68 in the August window, plus five videos deliberately excluded (with the reason). |
 
-**Live on the web:** <https://miayumengli.github.io/vex-override-game-room/>
+**Live on the web:** <https://miayumengli.github.io/vex-override-game-references/>
 Public, no sign-in. Served by GitHub Pages from `main` in
-[miayumengli/vex-override-game-room](https://github.com/miayumengli/vex-override-game-room).
-Renamed from `vex-override-war-room` on 2026-11-15; GitHub redirects the old repo URL.
+[miayumengli/vex-override-game-references](https://github.com/miayumengli/vex-override-game-references).
 
-Also published as a private Claude artifact (same content, sign-in required):
-<https://claude.ai/artifact/EZVjNUpmo4mrGsb4bcfKNE>
-
-`override-game-room.html` in this folder is the **source of truth** for that artifact.
-Edit it here and republish to the URL above; the artifact keeps the same link across
-versions. Do not keep a second copy elsewhere.
+> **This is a clone.** Copied with its full history from
+> [miayumengli/vex-override-game-room](https://github.com/miayumengli/vex-override-game-room)
+> on 2026-12-05, to be taken in a different direction as reference material.
+>
+> That repo remains the source of truth for the page and for the private Claude artifact at
+> <https://claude.ai/artifact/EZVjNUpmo4mrGsb4bcfKNE>. Edits made **here** reach neither of
+> them, and the two repositories drift apart the moment either one changes. Decide which
+> repo owns a change before making it.
 
 ## How the list was built
 
