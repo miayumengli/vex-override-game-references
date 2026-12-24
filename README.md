@@ -34,7 +34,7 @@ Public, no sign-in. Served by GitHub Pages from `main` in
 2. For every candidate, the **exact** publish date, duration and view count read from the
    video's own watch page rather than from YouTube's rounded search labels ("3 mo ago").
 3. Two windows, same method:
-   - **Season list** — top 50 of the 184 Override videos found published on or after 1 Aug.
+   - **Season list** — top 50 of the 183 Override videos found published on or after 1 Aug.
    - **Recent list** — top 20 published 24 Nov – 24 Dec 2026.
 
 2,511 candidate ids were screened in the December refresh, against 198 in November.
@@ -52,7 +52,7 @@ clip has over 115,000 views, three times the season's most-watched skills run.
 
 ## What changed between 14 November and 24 December
 
-Nineteen videos entered the fifty and nineteen left. **Only five of the nineteen are new
+Eighteen videos entered the fifty and eighteen left. **Only five of the eighteen are new
 material.**
 
 | Why a video entered the fifty | Count |
@@ -60,7 +60,7 @@ material.**
 | Published since 14 November | 5 |
 | Known in November, held out only because the lists were kept disjoint | 7 |
 | Known in November, below the old cut, risen on views | **0** |
-| Missed by the November sweep entirely | 7 |
+| Missed by the November sweep entirely | 6 |
 
 **The zero is the finding.** The cut line nearly doubled — rank 50 went from 6,215 views to
 11,542 — and not one video that sat at 51–68 in November crossed it. The November edition
@@ -87,21 +87,21 @@ wider sweep rather than a change in what teams publish.
 ## Findings
 
 - **The page now has a skills tab.** *Combined review* lists all 30 skills runs found in the season window, most-watched first, with each run's ladder and official status, and a table of the highest score posted on each ladder. Read scores within a ladder, never across.
-- **The skills ceiling stopped at 256.** 88 points on 14 August, 128 on 18 August, 226 on
-  22 September, 236 on 18 October, 256 on 12 October. 66799T matched 256 on 25 October and
-  63780D on 14 November. Nothing above 256 has been published since. The climb took ten
-  weeks; the plateau is now six.
+- **The combined skills ceiling stopped at 256.** Combined scores reached 226 on 22 September
+  and 256 on 12 October; 66799T matched it on 25 October and 63780D on 14 November. Nothing
+  higher has been posted since: ten weeks flat, after three weeks to get there from 226.
+  Driver and autonomous runs are separate ladders, not steps on the same climb.
 - **Mechanism explainers are the season's growth format.** Joseph973 went from two entries to
   five, four of them inside the fifty, teaching one mechanism per video with reference photos
-  linked off-site. The channel had no presence in November's season list at all.
+  linked off-site. In November, two of those four sat in the recent list and two had not been found at all.
 - **`Luke does robotics` is now the most-represented channel**, with seven entries across both
   lists, overtaking FUN Robotics Network's six.
 - **The VEX Analyst has dropped out of both lists**, from four entries in November to none. Its
   videos did not lose views; the cut line moved past them.
 - **Pits & Parts remains the best source for design depth.** Three teams now have both a pit
   walkthrough and their own robot explanation — 471B, 11101B and 1698Z.
-- **Teams state their power budgets more often than they used to.** 11101B, 471B, CAUTION and
-  2360A all publish watt-by-watt breakdowns in their descriptions.
+- **Several teams publish watt-by-watt power budgets** in their descriptions — 11101B, 471B
+  and CAUTION among the videos in these lists.
 
 ## Channels worth following
 
@@ -117,7 +117,7 @@ Counts are distinct videos across both ranked lists; subscriber figures from 24 
 ## Caveats
 
 - **The pool is a floor, not a census.** Every widening of the search method has found videos
-  the previous one missed — seven of the current fifty were published before 14 November and
+  the previous one missed — six of the current fifty were published before 14 November and
   were simply not found then. A third sweep would probably find more.
 - **Two distinct failure modes produced those misses.** Most Override videos that get missed
   do not carry the word "Override" in the title — skills runs in particular are often just a
@@ -132,5 +132,6 @@ Counts are distinct videos across both ranked lists; subscriber figures from 24 
   and Pinnacle-only material is excluded — including one `Luke does robotics` video with
   15,740 views that would otherwise rank. No Pinnacle-specific sweep has been run. This
   remains the largest known gap.
-- **Event winners are incomplete.** Four of the thirteen events in the page's table show no
-  winning alliance, because no video in the lists states one.
+- **Event winners are incomplete and partly inferred.** Four of the thirteen events show no
+  winning alliance, and five more show only the alliance a finals video lists first — the red
+  alliance, not necessarily the winner. Those five are marked on the page.
