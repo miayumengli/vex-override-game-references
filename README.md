@@ -8,10 +8,11 @@ skills runs and competition footage published **since 1 August 2026**. First col
 
 | File | What it is |
 |---|---|
-| `override-game-room.html` | **VEX/RECF 2026-2027 Game Room — Override/Pinnacle** — the full write-up as a standalone page. Four tabbed views: the season 50, the recent 20, a combined review of all 30 skills runs found in the season window, and the channels. Each list has a summary per video; the season view also carries trends, an events table and the below-cut sections. Open it in a browser. |
+| `override-game-room.html` | **VEX/RECF 2026-2027 Game Room — Override/Pinnacle** — the full write-up as a standalone page. Five tabbed views: the season 50, the recent 20, the 20 from 14 Oct – 14 Nov, a combined review of all 30 skills runs found in the season window, and the channels. Each list has a summary per video; the season view also carries trends, an events table and the below-cut sections. Open it in a browser. |
 | `index.html` | Entry point for GitHub Pages — forwards to the page above so the root URL works. Not used locally. |
 | `videos-top50.csv` | The ranked 50 since 1 Aug: rank, title, channel, category, publish date, duration, views, URL. |
 | `videos-top20-last30days.csv` | The ranked 20 published 24 Nov – 24 Dec 2026, same columns (22 rows: the top 20 plus the two just outside). |
+| `videos-top20-oct14-nov14.csv` | The ranked 20 published 14 Oct – 14 Nov 2026 — the November edition's "last 30 days" window, re-ranked on 24 Dec views and the wider pool. Same columns, 22 rows (the top 20 plus two just outside). |
 | `videos-below-cut.csv` | Ranks 51–68 in the August window, plus seven videos deliberately excluded (with the reason). |
 
 **Live on the web:** <https://miayumengli.github.io/vex-override-game-references/>
