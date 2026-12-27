@@ -48,7 +48,7 @@ button.fact[aria-pressed="true"]{background:var(--accent);border-color:var(--acc
 button.fact[aria-pressed="true"] .k{color:var(--on-accent);opacity:.8}
 button.fact[aria-pressed="true"] .v{color:var(--on-accent)}
 button.fact:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
-a.fact{display:block;text-decoration:none;transition:border-color .12s}a.fact:hover{border-color:var(--accent)}a.fact:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+a.fact{display:block;text-decoration:none;transition:border-color .12s}a.fact[aria-current="page"]{background:var(--accent);border-color:var(--accent);cursor:default}a.fact[aria-current="page"] .k{color:var(--on-accent);opacity:.8}a.fact[aria-current="page"] .v{color:var(--on-accent)}a.fact:hover{border-color:var(--accent)}a.fact:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .tabhint{margin:10px 0 0;font-family:var(--font-mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
 @media (prefers-reduced-motion:reduce){button.fact{transition:none}}
 
@@ -130,16 +130,16 @@ footer a{color:var(--accent)}
 <div class="wrap">
 <header>
   <h1>VEX/RECF 2026-2027 Game Room<span class="h1-sub">Override/Pinnacle</span></h1>
-  <p class="lede">The most-watched Override videos — robot reveals, pit build walkthroughs, signature-event eliminations, skills runs and design analysis — ranked by view count, each with what it actually covers. Three lists — the season since 1 August, the last thirty days, and the thirty days before that — a list of the season&#8217;s skills runs, and the channels behind them. The lists overlap where a recent video is also one of the season's most-watched. Pick a view below.</p>
+  <p class="lede">The most-watched Override videos — robot reveals, pit build walkthroughs, signature-event eliminations, skills runs and design analysis — ranked by view count, each with what it actually covers. Three lists — the season since 1 August, the last thirty days, and the thirty days before that — a list of the season&#8217;s skills runs, and the channels behind them. The lists overlap where a recent video is also one of the season's most-watched. Pick a view below; each opens in its own window.</p>
   <p class="tabhint" id="tabhint">Choose a list</p>
   <div class="facts" role="group" aria-labelledby="tabhint">
-    <button type="button" class="fact" id="tab-season" data-panel="panel-season" aria-pressed="true" aria-controls="panel-season"><span class="k">Season list</span><span class="v">Top 50 since 1 Aug</span></button>
-    <button type="button" class="fact" id="tab-recent" data-panel="panel-recent" aria-pressed="false" aria-controls="panel-recent"><span class="k">Recent list</span><span class="v">Top 20 since 24 Nov</span></button>
-    <button type="button" class="fact" id="tab-octnov" data-panel="panel-octnov" aria-pressed="false" aria-controls="panel-octnov"><span class="k">Oct–Nov list</span><span class="v">Top 20, 14 Oct – 14 Nov</span></button>
-    <button type="button" class="fact" id="tab-channels" data-panel="panel-channels" aria-pressed="false" aria-controls="panel-channels"><span class="k">Popular channels</span><span class="v">4 worth following</span></button>
-    <button type="button" class="fact" id="tab-skills" data-panel="panel-skills" aria-pressed="false" aria-controls="panel-skills"><span class="k">Skills runs</span><span class="v">All 30, with routes</span></button>
-    <a class="fact" href="https://miayumengli.github.io/vex-override-game-references/reviews/override-design-views/index.html"><span class="k">Design review</span><span class="v">32 robots, close-ups &#8599;</span></a>
-    <a class="fact" href="https://miayumengli.github.io/vex-override-game-references/reviews/skills-review.html"><span class="k">Skills review</span><span class="v">31 runs, one argument &#8599;</span></a>
+    <a class="fact" id="tab-season" data-panel="panel-season" href="#season" target="_blank" rel="noopener"><span class="k">Season list</span><span class="v">Top 50 since 1 Aug</span></a>
+    <a class="fact" id="tab-recent" data-panel="panel-recent" href="#recent" target="_blank" rel="noopener"><span class="k">Recent list</span><span class="v">Top 20 since 24 Nov</span></a>
+    <a class="fact" id="tab-octnov" data-panel="panel-octnov" href="#octnov" target="_blank" rel="noopener"><span class="k">Oct–Nov list</span><span class="v">Top 20, 14 Oct – 14 Nov</span></a>
+    <a class="fact" id="tab-channels" data-panel="panel-channels" href="#channels" target="_blank" rel="noopener"><span class="k">Popular channels</span><span class="v">4 worth following</span></a>
+    <a class="fact" id="tab-skills" data-panel="panel-skills" href="#skills" target="_blank" rel="noopener"><span class="k">Skills runs</span><span class="v">All 30, with routes</span></a>
+    <a class="fact" href="https://miayumengli.github.io/vex-override-game-references/reviews/override-design-views/index.html" target="_blank" rel="noopener"><span class="k">Design review</span><span class="v">32 robots, close-ups &#8599;</span></a>
+    <a class="fact" href="https://miayumengli.github.io/vex-override-game-references/reviews/skills-review.html" target="_blank" rel="noopener"><span class="k">Skills review</span><span class="v">31 runs, one argument &#8599;</span></a>
   </div>
   <p class="sec-note" style="margin-top:12px">Pool screened: 2,511 videos, read 24 December 2026.</p>
 </header>
@@ -339,7 +339,7 @@ footer a{color:var(--accent)}
   <p class="sec-note">Six patterns, drawn from the videos above rather than from commentary around them.</p>
   <div class="notes">
     <div class="note"><h3>Mechanism explainers took the season</h3><p>Joseph973 had two entries in November and has five now, four of them in the fifty (#3, #8, #21, #26). Build breakdowns are 12 of the 50 against 8 six weeks ago. Two of those four (#3, #26) were in November&#8217;s recent list and kept out of the season list only because the two lists were held apart; the other two (#8, #21) the November sweep never found.</p></div>
-    <div class="note"><h3>The combined skills ceiling stopped at 256</h3><p>Combined scores reached 226 on 22 September (#23) and 256 on 12 October (#2); 66799T matched 256 on 25 October (#43) and 63780D on 14 November (#47). Nothing higher has been posted since: ten weeks flat, after three weeks to get there from 226. The single-ladder runs in this list — the 128 driver run of 18 August (#10), the 88 autonomous run of 14 August (#41) — are on separate ladders, not steps on the same climb. The <em>Skills runs</em> tab keeps them apart.</p></div>
+    <div class="note"><h3>The combined skills ceiling stopped at 256</h3><p>Combined scores reached 226 on 22 September (#23) and 256 on 12 October (#2); 66799T matched 256 on 25 October (#43) and 63780D on 14 November (#47). Nothing higher has been posted since: ten weeks flat, after three weeks to get there from 226. The single-ladder runs in this list — the 128 driver run of 18 August (#10), the 88 autonomous run of 14 August (#41) — are on separate ladders, not steps on the same climb. The <em>Skills runs</em> view keeps them apart.</p></div>
     <div class="note"><h3>The cut line nearly doubled and nobody climbed into it</h3><p>Rank 50 went from 6,215 views to 11,542. Yet not one video that sat at 51–68 in November crossed the line. Every change came from new publishing, from the two lists no longer being held apart, or from this sweep reaching further — none from view growth. The November warning that ranks 50 and 51 were 51 views apart was watching the wrong risk.</p></div>
     <div class="note"><h3>Reveals are down to 20 of 50</h3><p>From 24 in November, and the fall is not because teams stopped posting reveals — it is because explainers and skills runs outranked them. Reveals still cluster in waves: Mall of America in August, Speedway in September, and a winter wave through December aimed at LAUNCH, Slugger and Sugar Rush.</p></div>
     <div class="note"><h3>Pits &amp; Parts is still the design archive</h3><p>FUN Robotics Network holds five of the fifty (#6, #9, #17, #33, #36) — six across both lists — and covers the robots that go on to win signatures. Three teams now have both a Pits &amp; Parts walkthrough and their own robot explanation — 471B, 11101B and 1698Z — and watching each pair back to back is the best design study here.</p></div>
@@ -530,22 +530,27 @@ footer a{color:var(--accent)}
 
 <script>
 (function(){
-  var tabs=document.querySelectorAll('button.fact[data-panel]');
-  function show(id){
+  // Each tile opens its view in a new window: the page reads the view from the address
+  // (#season, #recent, #octnov, #channels, #skills) and shows only that panel.
+  var tabs=document.querySelectorAll('a.fact[data-panel]');
+  var names={};
+  tabs.forEach(function(t){names[t.getAttribute('href').slice(1)]=t.dataset.panel;});
+  function show(name){
+    var id=names[name]||'panel-season';
     tabs.forEach(function(t){
       var on=(t.dataset.panel===id);
-      t.setAttribute('aria-pressed',String(on));
+      if(on){t.setAttribute('aria-current','page');}else{t.removeAttribute('aria-current');}
       var panel=document.getElementById(t.dataset.panel);
       if(panel){panel.hidden=!on;}
     });
-    try{window.localStorage.setItem('override-list',id);}catch(e){}
   }
   tabs.forEach(function(t){
-    t.addEventListener('click',function(){show(t.dataset.panel);});
+    t.addEventListener('click',function(e){
+      if(t.getAttribute('aria-current')==='page'){e.preventDefault();}
+    });
   });
-  var saved=null;
-  try{saved=window.localStorage.getItem('override-list');}catch(e){}
-  if(['panel-recent','panel-octnov','panel-season','panel-skills','panel-channels'].indexOf(saved)>=0){show(saved);}
+  show(location.hash.slice(1));
+  window.addEventListener('hashchange',function(){show(location.hash.slice(1));});
 })();
 (function(){
   var chips=document.querySelectorAll('.chip');

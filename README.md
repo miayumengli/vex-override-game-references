@@ -8,7 +8,7 @@ skills runs and competition footage published **since 1 August 2026**. First col
 
 | File | What it is |
 |---|---|
-| `override-game-room.html` | **VEX/RECF 2026-2027 Game Room — Override/Pinnacle** — the full write-up as a standalone page. Five tabbed views: the season 50, the recent 20, the 20 from 14 Oct – 14 Nov, a skills-runs list of all 30 skills runs found in the season window, each linked to its route analysis, and the channels. Each list has a summary per video; the season view also carries trends, an events table and the below-cut sections. Open it in a browser. |
+| `override-game-room.html` | **VEX/RECF 2026-2027 Game Room — Override/Pinnacle** — the full write-up as a standalone page. Five views, each opening in its own window: the season 50, the recent 20, the 20 from 14 Oct – 14 Nov, a skills-runs list of all 30 skills runs found in the season window, each linked to its route analysis, and the channels. Each list has a summary per video; the season view also carries trends, an events table and the below-cut sections. Open it in a browser. |
 | `index.html` | Entry point for GitHub Pages — forwards to the page above so the root URL works. Not used locally. |
 | `videos-top50.csv` | The ranked 50 since 1 Aug: rank, title, channel, category, publish date, duration, views, URL. |
 | `videos-top20-last30days.csv` | The ranked 20 published 24 Nov – 24 Dec 2026, same columns (22 rows: the top 20 plus the two just outside). |
