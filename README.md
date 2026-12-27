@@ -13,6 +13,7 @@ skills runs and competition footage published **since 1 August 2026**. First col
 | `videos-top50.csv` | The ranked 50 since 1 Aug: rank, title, channel, category, publish date, duration, views, URL. |
 | `videos-top20-last30days.csv` | The ranked 20 published 24 Nov – 24 Dec 2026, same columns (22 rows: the top 20 plus the two just outside). |
 | `videos-top20-oct14-nov14.csv` | The ranked 20 published 14 Oct – 14 Nov 2026 — the November edition's "last 30 days" window, re-ranked on 24 Dec views and the wider pool. Same columns, 22 rows (the top 20 plus two just outside). |
+| `reviews/` | **Exists only in this repo.** Design and skills reviews: 32 robot design pages with 743 close-ups, the skills review, and per-run skills pages with route maps, served at <https://miayumengli.github.io/vex-override-game-references/reviews/>. Copied unchanged from the generated folders in the research tree on 2026-12-27. Every frame comes from a team's or channel's own public video; team members' faces appear in many design frames and were not blurred. |
 | `videos-below-cut.csv` | Ranks 51–68 in the August window, plus seven videos deliberately excluded (with the reason). |
 
 **Live on the web:** <https://miayumengli.github.io/vex-override-game-references/>

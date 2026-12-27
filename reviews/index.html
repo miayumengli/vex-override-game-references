@@ -1,0 +1,52 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VEX Override — design and skills reviews</title><style>
+:root{color-scheme:light;--ink:#1d2330;--muted:#5d6675;--line:#e3e6ec;--bg:#f6f7f9;--accent:#c2410c;--chip:#eef1f6}
+*{box-sizing:border-box}body{margin:0;font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg)}
+a{color:#1d4ed8}code{font:13px ui-monospace,Consolas,monospace;background:var(--chip);padding:1px 5px;border-radius:4px}
+header{background:#fff;border-bottom:1px solid var(--line);padding:28px 32px 20px}
+header .crumb{font-size:14px;color:var(--muted)}header h1{margin:6px 0 4px;font-size:30px;line-height:1.2}
+header .sub{color:var(--muted);margin:0 0 14px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px;margin:0}
+.facts div{background:var(--chip);border-radius:8px;padding:8px 12px}.facts dt{font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
+.facts dd{margin:2px 0 0;font-size:15px}
+main{max-width:1240px;margin:0 auto;padding:24px 32px 60px}
+section{background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px 24px;margin:0 0 22px}
+section h2{margin:0 0 12px;font-size:21px}.src{color:var(--muted);font-size:14px;margin:0 0 10px}
+ul.feat{padding-left:20px;margin:0}ul.feat li{margin:6px 0}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 6px}.toc a{background:var(--chip);border-radius:999px;padding:3px 12px;font-size:14px;text-decoration:none;color:var(--ink)}
+.sys h3{margin:24px 0 10px;font-size:18px;border-top:1px solid var(--line);padding-top:16px}.sys h3:first-of-type{border-top:0;padding-top:0;margin-top:4px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(360px,1fr));gap:16px}
+figure{margin:0;background:#fafbfc;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+figure img{display:block;width:100%;height:auto;cursor:zoom-in;background:#ddd}
+figcaption{padding:8px 12px 10px;font-size:14px}figcaption .meta{display:block;color:var(--muted);font-size:12.5px;margin-top:3px}
+.tp{display:inline-block;background:#fde7d8;color:var(--accent);font-size:12px;border-radius:4px;padding:0 6px;margin-left:6px}
+.note{font-size:14px;color:var(--muted)}
+#lb{position:fixed;inset:0;background:rgba(10,12,16,.93);display:none;align-items:center;justify-content:center;flex-direction:column;z-index:9}
+#lb.on{display:flex}#lb img{max-width:96vw;max-height:84vh}#lb p{color:#e8e8e8;max-width:90vw;text-align:center;font-size:15px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:16px}
+.card{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;text-decoration:none;color:var(--ink)}
+.card img{width:100%;display:block;aspect-ratio:16/9;object-fit:cover}.card div{padding:10px 14px 12px}
+.card b{display:block;font-size:16px}.card span{font-size:13.5px;color:var(--muted)}
+main.doc{max-width:900px}main.doc h1{font-size:28px;line-height:1.25}main.doc h2{margin-top:34px;font-size:22px}
+main.doc h3{margin-top:24px}blockquote{margin:14px 0;padding:6px 16px;border-left:3px solid var(--accent);background:#fff;color:var(--muted)}
+.tw{overflow-x:auto;margin:12px 0}table{border-collapse:collapse;font-size:14.5px;background:#fff}
+th,td{border:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top}th{background:var(--chip)}
+pre{background:#fff;border:1px solid var(--line);border-radius:8px;padding:12px;overflow-x:auto}hr{border:0;border-top:1px solid var(--line);margin:30px 0}
+.crumb a{color:var(--muted)}</style></head><body>
+<header><p class="crumb"><a href="https://miayumengli.github.io/vex-override-game-references/override-game-room.html">&larr; VEX/RECF 2026-2027 Game Room</a></p>
+<h1>VEX Override — design and skills reviews</h1>
+<p class="sub">How the season's robots are built and how its skills runs score, drawn from the teams' and reviewers' own YouTube videos. Companion to the Game Room's ranked lists. Compiled 24–27 December 2026.</p></header>
+<main>
+<div class="cards">
+<a class="card" href="override-design-views/index.html"><img src="override-design-views/16610a/thumbs/02-intake-a-piston-lifts-the-intake-to-just-above-.jpg" alt=""><div><b>Robot designs</b><span>32 robots with a design video of their own. What each builder says about the lift, claw, intake, toggles, drive and power budget, with 743 close-up frames filed by subsystem.</span></div></a>
+<a class="card" href="skills-review.html"><div><b>Skills review</b><span>The season's skills runs read as one argument: how the 256 ceiling was reached and held, why driver and autonomous are separate ladders, and what the record holders do and do not publish.</span></div></a>
+<a class="card" href="override-runs/index.html"><div><b>Skills runs, one by one</b><span>Each skills run with its score, a route drawn on the field and robot close-ups, and whether the footage supports the score it claims.</span></div></a>
+</div>
+<section style="margin-top:22px"><h2>Read this before relying on any of it</h2><ul class="feat">
+<li><strong>Every frame comes from a team's or channel's own public YouTube video, and many show people.</strong> Most of these teams are students. Team members' faces appear in many of the design frames — the whole-robot and match shots especially — and were not blurred. In the skills frames, clearly visible bystanders' faces were blurred, though not checked one by one.</li>
+<li><strong>The design pages are built from what builders say, not from watching.</strong> Each close-up was cut at the moment the captions say a part is being shown, so some frames show the part beside it, or a hand in front of it.</li>
+<li><strong>The skills route analyses are read from footage frame by frame.</strong> Scores marked as not matching are that reading, not an official ruling. Nothing here was checked against RobotEvents.</li>
+<li><strong>Auto-generated captions mishear team numbers and part names.</strong> Figures that rest on captions alone are flagged on the pages that use them.</li>
+<li><strong>This is a sample of what teams chose to show.</strong> Teams that hold records do not always publish them, so the best designs and runs of the season may not be here at all.</li>
+</ul></section>
+</main></body></html>
