@@ -4,26 +4,26 @@
 <style>
 /* Layout: a scouting sheet — sticky filter rail above a ranked list of season film */
 :root{
-  --bg:#F5F7FA; --surface:#FFFFFF; --surface-2:#EDF1F6; --line:#DCE3EC;
-  --fg:#101722; --muted:#5B6878;
-  --accent:#0B52C4; --accent-soft:#E3EBFA; --on-accent:#FFFFFF;
-  --hot:#C62F28; --hot-soft:#FBE6E4;
+  --bg:#FBF6EE; --surface:#FFFDF9; --surface-2:#F4EBDD; --line:#E8DCC8;
+  --fg:#2A1E14; --muted:#75604E;
+  --accent:#B9400B; --accent-soft:#FCE7D6; --on-accent:#FFFFFF;
+  --hot:#B42318; --hot-soft:#FBE4DD;
   --font-display:"Space Grotesk","Segoe UI",system-ui,sans-serif;
   --font-body:"Inter","Segoe UI",system-ui,sans-serif;
   --font-mono:"IBM Plex Mono",ui-monospace,"Cascadia Mono",Consolas,monospace;
 }
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
-  --bg:#0D1117; --surface:#161C25; --surface-2:#1D242F; --line:#2A323E;
-  --fg:#E7ECF3; --muted:#97A3B4;
-  --accent:#6AA3FF; --accent-soft:#17263F; --on-accent:#0D1117;
-  --hot:#FF7B6E; --hot-soft:#331A17;
+  --bg:#1A1410; --surface:#231B15; --surface-2:#2C221A; --line:#3B2E24;
+  --fg:#F3E9DC; --muted:#BCA892;
+  --accent:#F59E5B; --accent-soft:#3A2416; --on-accent:#1A1410;
+  --hot:#FF8A70; --hot-soft:#3A1C15;
   color-scheme:dark;
 }}
 :root[data-theme="dark"]{
-  --bg:#0D1117; --surface:#161C25; --surface-2:#1D242F; --line:#2A323E;
-  --fg:#E7ECF3; --muted:#97A3B4;
-  --accent:#6AA3FF; --accent-soft:#17263F; --on-accent:#0D1117;
-  --hot:#FF7B6E; --hot-soft:#331A17;
+  --bg:#1A1410; --surface:#231B15; --surface-2:#2C221A; --line:#3B2E24;
+  --fg:#F3E9DC; --muted:#BCA892;
+  --accent:#F59E5B; --accent-soft:#3A2416; --on-accent:#1A1410;
+  --hot:#FF8A70; --hot-soft:#3A1C15;
   color-scheme:dark;
 }
 *{box-sizing:border-box}
@@ -136,12 +136,14 @@ footer a{color:var(--accent)}
     <a class="fact" id="tab-season" data-panel="panel-season" href="#season" target="_blank" rel="noopener"><span class="k">Season list</span><span class="v">Top 50 since 1 Aug</span></a>
     <a class="fact" id="tab-recent" data-panel="panel-recent" href="#recent" target="_blank" rel="noopener"><span class="k">Recent list</span><span class="v">Top 20 since 24 Nov</span></a>
     <a class="fact" id="tab-octnov" data-panel="panel-octnov" href="#octnov" target="_blank" rel="noopener"><span class="k">Oct–Nov list</span><span class="v">Top 20, 14 Oct – 14 Nov</span></a>
-    <a class="fact" id="tab-channels" data-panel="panel-channels" href="#channels" target="_blank" rel="noopener"><span class="k">Popular channels</span><span class="v">4 worth following</span></a>
     <a class="fact" id="tab-skills" data-panel="panel-skills" href="#skills" target="_blank" rel="noopener"><span class="k">Skills runs</span><span class="v">All 30, with routes</span></a>
     <a class="fact" href="https://miayumengli.github.io/vex-override-game-references/reviews/override-design-views/index.html" target="_blank" rel="noopener"><span class="k">Design review</span><span class="v">32 robots, close-ups &#8599;</span></a>
     <a class="fact" href="https://miayumengli.github.io/vex-override-game-references/reviews/skills-review.html" target="_blank" rel="noopener"><span class="k">Skills review</span><span class="v">31 runs, one argument &#8599;</span></a>
   </div>
   <p class="sec-note" style="margin-top:12px">Pool screened: 2,511 videos, read 24 December 2026.</p>
+  <div class="facts" role="group" aria-label="Channels" style="margin-top:12px">
+    <a class="fact" id="tab-channels" data-panel="panel-channels" href="#channels" target="_blank" rel="noopener"><span class="k">Popular channels</span><span class="v">4 worth following</span></a>
+  </div>
 </header>
 
 <div id="panel-recent" hidden>
@@ -234,7 +236,7 @@ footer a{color:var(--accent)}
 
 <li class="row" data-cat="reveal"><span class="rank">01</span><div class="vid"><a class="vid-title" href="https://www.youtube.com/watch?v=AuNkyH8FBdE">16610A Snacky Cakes — Early Season Reveal</a><p class="sub"><span class="tag is-key">Reveal</span> Snacky Cakes Robotics · 6 Aug · 1:07</p><p class="sum">The most-watched team video of the season. A 67-second run-through of the robot's differential elevator, the mechanism that set the early template for tall, fast stacking in Override.</p></div><div class="count"><b>45,459</b><span>views</span></div></li>
 
-<li class="row" data-cat="skills" data-ladder="combined"><span class="rank">02</span><div class="vid"><a class="vid-title" href="https://www.youtube.com/watch?v=8KwrjJ-qSug">8737M ROKKR — 256 Skills World Record</a><p class="sub"><span class="tag is-key">Skills</span> Max Sun · 12 Oct · 0:59</p><p class="sum">The skills world record as of mid-October, set at Smoky Mountain Forge. One minute, 256 points — double the August benchmark.</p></div><div class="count"><b>37,878</b><span>views</span></div></li>
+<li class="row" data-cat="skills" data-ladder="combined"><span class="rank">02</span><div class="vid"><a class="vid-title" href="https://www.youtube.com/watch?v=8KwrjJ-qSug">8737M ROKKR — 256 Skills World Record</a><p class="sub"><span class="tag is-key">Skills</span> Max Sun · 12 Oct · 0:59</p><p class="sum">The skills world record as of mid-October, set at Smoky Mountain Forge: 256 combined, a driver run and an autonomous run added together. The 59-second video can show only one of the two.</p></div><div class="count"><b>37,878</b><span>views</span></div></li>
 
 <li class="row" data-cat="build"><span class="rank">03</span><div class="vid"><a class="vid-title" href="https://www.youtube.com/watch?v=mbBB18LPQ2Y">RATCHETING CLAW Explanation</a><p class="sub"><span class="tag is-key">Build</span> Joseph973 · 16 Oct · 3:03</p><p class="sum">A close-up build guide to a new claw type that ratchets, with linked reference photos. The most-watched video published between mid-October and mid-November, and the clearest sign that mechanism explainers now outdraw reveals.</p></div><div class="count"><b>37,349</b><span>views</span></div></li>
 
@@ -535,14 +537,17 @@ footer a{color:var(--accent)}
   var tabs=document.querySelectorAll('a.fact[data-panel]');
   var names={};
   tabs.forEach(function(t){names[t.getAttribute('href').slice(1)]=t.dataset.panel;});
+  // No view named in the address means the home page: just the menu, no list and no footer.
+  var foot=document.querySelector('footer');
   function show(name){
-    var id=names[name]||'panel-season';
+    var id=names[name]||null;
     tabs.forEach(function(t){
       var on=(t.dataset.panel===id);
       if(on){t.setAttribute('aria-current','page');}else{t.removeAttribute('aria-current');}
       var panel=document.getElementById(t.dataset.panel);
       if(panel){panel.hidden=!on;}
     });
+    if(foot){foot.hidden=!id;}
   }
   tabs.forEach(function(t){
     t.addEventListener('click',function(e){
