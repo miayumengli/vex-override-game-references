@@ -48,6 +48,7 @@ button.fact[aria-pressed="true"]{background:var(--accent);border-color:var(--acc
 button.fact[aria-pressed="true"] .k{color:var(--on-accent);opacity:.8}
 button.fact[aria-pressed="true"] .v{color:var(--on-accent)}
 button.fact:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+a.fact{display:block;text-decoration:none;transition:border-color .12s}a.fact:hover{border-color:var(--accent)}a.fact:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .tabhint{margin:10px 0 0;font-family:var(--font-mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
 @media (prefers-reduced-motion:reduce){button.fact{transition:none}}
 
@@ -137,9 +138,10 @@ footer a{color:var(--accent)}
     <button type="button" class="fact" id="tab-octnov" data-panel="panel-octnov" aria-pressed="false" aria-controls="panel-octnov"><span class="k">Oct–Nov list</span><span class="v">Top 20, 14 Oct – 14 Nov</span></button>
     <button type="button" class="fact" id="tab-channels" data-panel="panel-channels" aria-pressed="false" aria-controls="panel-channels"><span class="k">Popular channels</span><span class="v">4 worth following</span></button>
     <button type="button" class="fact" id="tab-skills" data-panel="panel-skills" aria-pressed="false" aria-controls="panel-skills"><span class="k">Combined review</span><span class="v">Top 30 skills runs</span></button>
-    <div class="fact"><span class="k">Pool screened</span><span class="v">2,511 videos · 12/24/2026</span></div>
+    <a class="fact" href="https://miayumengli.github.io/vex-override-game-references/reviews/override-design-views/index.html"><span class="k">Design review</span><span class="v">32 robots, close-ups &#8599;</span></a>
+    <a class="fact" href="https://miayumengli.github.io/vex-override-game-references/reviews/skills-review.html"><span class="k">Skills review</span><span class="v">31 runs, one argument &#8599;</span></a>
   </div>
-  <p class="sec-note" style="margin-top:14px">Also: <a href="https://miayumengli.github.io/vex-override-game-references/reviews/" style="color:var(--accent)">design and skills reviews</a> — how the season&#8217;s robots are built and how its skills runs score, with close-ups from the teams&#8217; own videos.</p>
+  <p class="sec-note" style="margin-top:12px">Pool screened: 2,511 videos, read 24 December 2026.</p>
 </header>
 
 <div id="panel-recent" hidden>
