@@ -126,7 +126,8 @@ Counts are distinct videos across both ranked lists; subscriber figures from 24 
   search, and at least one correctly-titled reveal was still not surfaced by any query.
 - View counts are a 24 December 2026 snapshot. Rank 50 and rank 51 are 117 views apart.
 - Summaries come from each video's own title, description and chapter list. **Nobody watched
-  these videos.** Where a team posted no description, the summary says only what the title and
+  these videos**, with one exception: the page's note on 169A's 128 driver run comes from a
+  frame-by-frame reading of its footage, which finds it worth 18 as filmed. Where a team posted no description, the summary says only what the title and
   series format establish.
 - **Scope vs. title.** The page is titled "Override/Pinnacle", but every search targeted
   Override. RECF Pinnacle appears only where a team labelled its own Override video that way,
