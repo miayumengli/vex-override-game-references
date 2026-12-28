@@ -39,6 +39,8 @@ h1{font-size:clamp(28px,5.4vw,44px);font-weight:700;letter-spacing:-.02em;line-h
 .h1-sub{display:block;margin-top:7px;font-size:clamp(17px,3vw,26px);font-weight:500;letter-spacing:-.01em;color:var(--accent)}
 .lede{margin:14px 0 0;max-width:64ch;color:var(--muted);font-size:15px}
 .facts{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 0;padding:0}
+.facts.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));max-width:780px}
+@media (max-width:600px){.facts.grid3{grid-template-columns:1fr}}
 .fact{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:9px 13px;min-width:0;text-align:left;font-family:inherit;color:inherit}
 .fact .k{display:block;font-family:var(--font-mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
 .fact .v{display:block;margin:3px 0 0;font-family:var(--font-display);font-size:15px;font-weight:500;font-variant-numeric:tabular-nums}
@@ -132,7 +134,7 @@ footer a{color:var(--accent)}
   <h1>VEX/RECF 2026-2027 Game Room<span class="h1-sub">Override/Pinnacle</span></h1>
   <p class="lede">The most-watched Override videos — robot reveals, pit build walkthroughs, signature-event eliminations, skills runs and design analysis — ranked by view count, each with what it actually covers. Three lists — the season since 1 August, the last thirty days, and the thirty days before that — a list of the season&#8217;s skills runs, and the channels behind them. The lists overlap where a recent video is also one of the season's most-watched. Pick a view below; each opens in its own window.</p>
   <p class="tabhint" id="tabhint">Choose a list</p>
-  <div class="facts" role="group" aria-labelledby="tabhint">
+  <div class="facts grid3" role="group" aria-labelledby="tabhint">
     <a class="fact" id="tab-season" data-panel="panel-season" href="#season" target="_blank" rel="noopener"><span class="k">Season list</span><span class="v">Top 50 since 1 Aug</span></a>
     <a class="fact" id="tab-recent" data-panel="panel-recent" href="#recent" target="_blank" rel="noopener"><span class="k">Recent list</span><span class="v">Top 20 since 24 Nov</span></a>
     <a class="fact" id="tab-octnov" data-panel="panel-octnov" href="#octnov" target="_blank" rel="noopener"><span class="k">Oct–Nov list</span><span class="v">Top 20, 14 Oct – 14 Nov</span></a>
